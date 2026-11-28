@@ -3,7 +3,7 @@ import{createRoot}from'react-dom/client';
 import'./style.css';
 import'./polish.css';
 import{AuthArt,HeroArt,FoodThumb,ThankYouPage}from'./extras';
-const API=import.meta.env.VITE_API_URL||'http://localhost:4000/api';
+const API = 'https://nutritrack-api-yj1k.onrender.com/api';
 type User={id:string;email:string;username?:string;displayName:string;dateOfBirth?:string|null;dietaryPreferences?:string[];allergies?:string[]};
 type Food={id:string;name:string;generic_name?:string;brand?:string;category?:string;variant_count:number;has_legacy_record:boolean;calories_kcal?:number};
 type Variant={variant_id:string;variant_name:string;product_name?:string;packaging_type:string;preparation_method:string;salt_status:string;brand?:string;calories_kcal?:number;protein_g?:number;carbohydrates_g?:number;sugar_g?:number;fat_g?:number;fibre_g?:number;sodium_mg?:number;verification_status?:string;source_name?:string};

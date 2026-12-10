@@ -27,8 +27,5 @@ legacy/data/users.csv
 # TypeScript generated files
 *.tsbuildinfo
 
-# Environment secrets
-.env
-.env.*
-!.env.example
+# Environment examples
 !.env.sample

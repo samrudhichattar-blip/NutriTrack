@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.expo/
+**/.expo/
+coverage/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Sensitive user data
+legacy/data/users.csv
+
+# TypeScript generated files
+*.tsbuildinfo
+
+# Environment examples
+!.env.sample

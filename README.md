@@ -1,7 +1,28 @@
 # NutriTrack
 
 NutriTrack is a grocery and nutrition companion with a React website, an Expo React Native app, a Node.js/Express TypeScript API, PostgreSQL storage, and retained legacy C++ DSA coursework code.
+## Key Features
 
+- User registration and authentication
+- Personalized nutrition goal setting
+- Daily calorie and protein target estimation
+- Food search and filtering
+- Food recommendations based on saved goals and preferences
+- Meal and grocery basket planning
+- Quantity-aware basket calculations
+- Basket health score and nutrition insights
+- Responsive web application and mobile app support
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Backend | Node.js, Express, TypeScript |
+| Database | PostgreSQL |
+| Mobile | React Native, Expo |
+| Authentication | JWT, bcryptjs |
+| APIs | REST APIs |
 ## Project layout
 
 ```text
